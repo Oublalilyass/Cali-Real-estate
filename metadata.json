@@ -1,0 +1,6 @@
+{
+  "name": "Cali Signature Real Estate",
+  "description": "Immobilier de prestige et art de vivre au Maroc. Propriétés d'exception, villas de luxe, riads historiques et collection Off-Market à Marrakech, Casablanca et Rabat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
